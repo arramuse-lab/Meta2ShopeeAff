@@ -36,7 +36,7 @@ Copy the skill folders you need into your agent's skill directory, then follow t
 
 # Meta2ShopeeAff
 
-Kumpulan skill AI untuk menjalankan Meta Ads ke Shopee Affiliate tanpa boncos. Fokusnya angka dulu sebelum spend: hitung komisi bersih, Max CPC, dan break-even, baru buat kreatif dan jalankan iklan dengan aturan kill yang jelas.
+Kumpulan skill AI untuk platform seperti Muse, ChatGPT, dan Gemini AI yang membantu Anda menjalankan iklan Meta untuk Shopee Affiliate tanpa boncos. Fokusnya angka dulu sebelum spend: hitung komisi bersih, Max CPC, dan break-even, baru buat kreatif dan jalankan iklan dengan aturan kill yang jelas.
 
 ## Tentang
 
@@ -68,7 +68,7 @@ Salin folder skill yang dibutuhkan ke direktori skill agen Anda, lalu ikuti inst
 
 ## Bahasa Melayu
 
-Berapakah kos setiap klik yang masih berbaloi dengan komisen Shopee anda? Meta2ShopeeAff membantu pemasar afiliasi yang menggunakan Meta Ads untuk memilih produk, menguji iklan dengan bajet harian yang kecil dan menentukan bila sesuatu iklan patut dihentikan.
+Berapakah kos setiap klik yang masih berbaloi dengan komisen Shopee anda? Meta2ShopeeAff menyediakan kemahiran AI untuk platform seperti Muse, ChatGPT dan Gemini AI. Dengan kemahiran ini, pemasar afiliasi boleh memilih produk, menguji iklan Meta dengan bajet harian yang kecil dan menentukan bila iklan patut dihentikan.
 
 ### Cara merancang kempen
 
@@ -91,7 +91,7 @@ Salin folder kemahiran yang diperlukan ke dalam direktori kemahiran ejen anda da
 
 ## Filipino
 
-Magkano ang puwede mong bayaran sa bawat click nang may kita ka pa rin sa komisyon ng Shopee? Tinutulungan ka ng Meta2ShopeeAff na pumili ng produktong ia-advertise sa Meta, sumubok gamit ang maliit na pang-araw-araw na badyet, at malaman kung kailan dapat ihinto ang isang ad.
+Magkano ang puwede mong bayaran sa bawat click nang may kita ka pa rin sa komisyon ng Shopee? Ang Meta2ShopeeAff ay koleksiyon ng mga AI skill para sa mga platform tulad ng Muse, ChatGPT, at Gemini AI. Gamit ang mga ito, makakapili ka ng produktong ia-advertise sa Meta, makakapagsubok ng mga ad sa maliit na badyet bawat araw, at malalaman mo kung kailan dapat ihinto ang isang ad.
 
 ### Pagpaplano ng kampanya
 
@@ -114,7 +114,7 @@ Kopyahin ang mga folder ng skill na kailangan mo sa direktoryo ng mga skill ng i
 
 ## ภาษาไทย
 
-จ่ายค่าคลิกได้สูงสุดเท่าไรจึงจะยังมีกำไรจากค่าคอมมิชชัน Shopee? Meta2ShopeeAff ช่วยให้ผู้ทำ Shopee Affiliate เลือกสินค้าที่จะโปรโมตผ่าน Meta Ads ทดลองโฆษณาด้วยงบรายวันจำกัด และตัดสินใจว่าเมื่อไรควรหยุดโฆษณา
+จ่ายค่าคลิกได้สูงสุดเท่าไรจึงจะยังมีกำไรจากค่าคอมมิชชัน Shopee? Meta2ShopeeAff รวมทักษะ AI สำหรับแพลตฟอร์มอย่าง Muse, ChatGPT และ Gemini AI เพื่อช่วยให้ผู้ทำ Shopee Affiliate เลือกสินค้าที่จะโปรโมตผ่าน Meta Ads ทดลองโฆษณาด้วยงบรายวันจำกัด และตัดสินใจว่าเมื่อไรควรหยุดโฆษณา
 
 ### วางแผนแคมเปญ
 
@@ -137,7 +137,7 @@ Kopyahin ang mga folder ng skill na kailangan mo sa direktoryo ng mga skill ng i
 
 ## Tiếng Việt
 
-Bạn có thể trả tối đa bao nhiêu cho mỗi lượt nhấp mà vẫn có lãi từ hoa hồng Shopee? Meta2ShopeeAff giúp người làm tiếp thị liên kết chọn sản phẩm để quảng cáo trên Meta, thử nghiệm với ngân sách nhỏ mỗi ngày và quyết định khi nào nên dừng quảng cáo.
+Bạn có thể trả tối đa bao nhiêu cho mỗi lượt nhấp mà vẫn có lãi từ hoa hồng Shopee? Meta2ShopeeAff là bộ kỹ năng AI dành cho các nền tảng như Muse, ChatGPT và Gemini AI. Bộ kỹ năng này giúp người làm tiếp thị liên kết chọn sản phẩm để quảng cáo trên Meta, thử nghiệm với ngân sách nhỏ mỗi ngày và quyết định khi nào nên dừng quảng cáo.
 
 ### Lập kế hoạch chiến dịch
 
