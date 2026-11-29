@@ -2,7 +2,7 @@
 
 [English](#meta2shopeeaff) · [Bahasa Indonesia](#readme-id) · [Bahasa Melayu](#readme-ms) · [Filipino](#readme-fil) · [ภาษาไทย](#readme-th) · [Tiếng Việt](#readme-vi)
 
-A collection of AI skills for running Meta Ads to Shopee Affiliate without losing money. Numbers first before spending: calculate net commission, Max CPC, and break-even, then create creatives and run ads with clear kill rules.
+A collection of AI skills (Muse, ChatGPT, and Gemini Ai etc.) for running Meta Ads to Shopee Affiliate without losing money. Numbers first before spending: calculate net commission, Max CPC, and break-even, then create creatives and run ads with clear kill rules.
 
 ## About
 
